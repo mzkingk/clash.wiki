@@ -1,7 +1,15 @@
-Welcome to the clash wiki!
-
-xtls-rprx-splice example
+xtls-rprx-splice模式不会报错，但会被强行使用xtls-rprx-direct
+配置示例
 ```
 proxies:
-  - {name: xray, server: example.web.top, port: 443, type: vless, uuid: 8bca13d1-2955-e1ae-f390-7aba201f3a9c, cipher: auto, network: http, tls: true, flow: xtls-rprx-splice, skip-cert-verify: true}
+  - name: xtls
+    server: www.example.top
+    port: 443
+    type: vless
+    uuid: 78ca21d1-1254-e0ae-f289-4aba111f3a5d
+    cipher: auto
+    network: http
+    tls: true
+    flow: xtls-rprx-direct
+    skip-cert-verify: true
 ```
