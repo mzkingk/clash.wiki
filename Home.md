@@ -55,7 +55,6 @@ wget https://dl.google.com/go/go${goversion}.linux-amd64.tar.gz
 tar -C /usr/local -zxvf  go${goversion}.linux-amd64.tar.gz
 rm -rf go${goversion}.linux-amd64.tar.gz
 
-
 vim /etc/profile
 # 在最后一行添加
 export GOROOT=/usr/local/go
