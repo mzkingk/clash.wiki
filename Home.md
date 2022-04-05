@@ -48,7 +48,7 @@ trojan + direct + grpc
 # 编译
 准备工作
 ```
-goversion=1.16.5
+goversion=1.18
 
 sudo apt install make gcc zip
 wget https://dl.google.com/go/go${goversion}.linux-amd64.tar.gz
